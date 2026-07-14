@@ -1,0 +1,1 @@
+gcc -I ../headers -o proiektua proiektua.c pcb.c scheduler.c -lpthread
